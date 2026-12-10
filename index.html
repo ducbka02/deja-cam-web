@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DEJA — Vintage Film Camera &amp; Analog Darkroom</title>
+  <meta name="description" content="DEJA: Vintage Film Camera by Paper & Glass. 11 chemical cameras, 3-bay Optical Rig, and 20 clean-room film sets. Zero ads, zero tracking.">
+  <meta name="theme-color" content="#0C0E10">
+  <style>
+    :root {
+      --paper: #FAF8F5;
+      --ink: #0C0E10;
+      --muted: #5A5D64;
+      --hairline: rgba(12, 14, 16, 0.14);
+      --brand-dot: #DB001D;
+      --surface: #F2EFE9;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #0C0E10;
+        --ink: #ECEAE4;
+        --muted: #9A9DA6;
+        --hairline: rgba(236, 234, 228, 0.14);
+        --surface: #14171B;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    .wordmark {
+      font-weight: 900;
+      font-size: 36px;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .wordmark .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--brand-dot);
+      display: inline-block;
+      transform: translateY(-1px);
+    }
+    .mono {
+      font-family: ui-monospace, "SF Mono", "Space Mono", Menlo, Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    header {
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .tagline {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    main {
+      padding: 36px 0;
+    }
+    h1 {
+      font-size: 26px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    p {
+      margin: 0 0 18px;
+      font-size: 15.5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 28px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      padding: 18px;
+    }
+    .card h2 {
+      font-family: ui-monospace, "SF Mono", "Space Mono", Menlo, Consolas, monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 8px;
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      font-family: ui-monospace, "SF Mono", "Space Mono", Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+    }
+    .btn.primary {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    footer {
+      padding-top: 24px;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--hairline);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="wordmark" href="/">DEJA<span class="dot" aria-hidden="true"></span></a>
+      <div class="mono" style="margin-top: 10px;">Vintage Film Camera &amp; Analog Darkroom · Paper &amp; Glass</div>
+      <p class="tagline">Every moment happens once — shoot 35mm chemical cameras, custom-mod the 3-bay Optical Rig, and develop offline on your own device.</p>
+    </header>
+
+    <main>
+      <h1>Pure analog photography crafted for iOS &amp; Android.</h1>
+      <p><strong>DEJA: Vintage Film Camera</strong> combines 11 physically inspired film &amp; retro digital cameras, a modular 3-bay Optical Rig (Lens, Emulsion, Special Lab), 20 clean-room film sets across 120 film looks, and a tactile darkroom PrintLab — with <strong>zero ads</strong> and <strong>zero behavioral tracking</strong>.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>100% On-Device Lab</h2>
+          <p>Your photos, film reels, and optional EXIF location tags are processed locally on your phone and never uploaded to our servers.</p>
+        </div>
+        <div class="card">
+          <h2>DEJA Rewind</h2>
+          <p>Subscribe to unlock all 11 cameras, full 3-bay Optical Rig, 20 film sets, PrintLab frames, and 14 Collector App Icons.</p>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="/privacy/">Privacy Policy</a>
+        <a class="btn" href="/terms/">Terms of Use</a>
+      </div>
+    </main>
+
+    <footer>
+      <div>© 2026 Paper &amp; Glass · <code>@deja.cam</code> · <code>#shotondeja</code></div>
+      <div>Support: <a href="mailto:support@deja.cam">support@deja.cam</a> · <a href="mailto:ducbka02@gmail.com">ducbka02@gmail.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
